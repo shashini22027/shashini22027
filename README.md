@@ -1,16 +1,30 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Shashini Wijesingha</h1>
+<h3 align="center">Software Engineering Undergraduate<br>University of Kelaniya</h3>
 
-<!--
-**shashini22027/shashini22027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🎓 About Me
+💻 Passionate about Full-Stack Web Development and modern software technologies.  
+🤝 Always excited to collaborate on open-source and student projects.  
+🚀 Focused on building scalable, user-focused, and real-world software solutions.  
+🧩 Fun fact: Debugging and solving coding challenges is fun for me!  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Skills & Technologies
+
+| 🖥 Frontend | ⚙ Backend | 🧰 Databases & Tools |
+|------------|----------|---------------------|
+| ![](https://skillicons.dev/icons?i=html,css,js,react,tailwind) | ![](https://skillicons.dev/icons?i=java,spring,nodejs,express,php) | ![](https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,figma,docker,jira) |
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shashini22027&theme=tokyonight"/>
+</p>
+
+---
+
+⭐ **Feel free to explore my repositories and connect with me!**
